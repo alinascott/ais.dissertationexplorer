@@ -19,8 +19,8 @@
   },
   {
     "id": "indian_removal",
-    "label": "Indian Removal Era (c. 1820–1850)",
-    "short": "Indian Removal",
+    "label": "Removal Era (c. 1820–1850)",
+    "short": "Removal Era",
     "yearStart": 1820,
     "yearEnd": 1849,
     "source": "from dissertation front-matter Timeline (stated range c.1820–1850; narrowed here to 1820–1849 to avoid overlap with the Reservation Era, which the Timeline dates from 1850)",
