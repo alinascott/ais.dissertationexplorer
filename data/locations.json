@@ -24,7 +24,7 @@
   "suriname": { "label": "Suriname", "lat": 5.8520, "lon": -55.2038, "scope": "country" },
   "north_carolina": { "label": "North Carolina", "lat": 35.7596, "lon": -79.0193, "scope": "state" },
   "mississippi": { "label": "Mississippi", "lat": 32.3547, "lon": -89.3985, "scope": "state" },
-  "arkansas": { "label": "Arkansas (Fairfield)", "lat": 34.7465, "lon": -92.2896, "scope": "state" },
+  "arkansas": { "label": "Arkansas (Pine Bluff)", "lat": 34.2284, "lon": -92.0032, "scope": "city" },
   "washington_dc": { "label": "Washington, D.C. (federal action)", "lat": 38.9072, "lon": -77.0369, "scope": "federal" },
   "california": { "label": "California", "lat": 36.7783, "lon": -119.4179, "scope": "state" },
   "massachusetts": { "label": "Massachusetts (statewide)", "lat": 42.4072, "lon": -71.3824, "scope": "state" }

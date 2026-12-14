@@ -316,8 +316,8 @@
     "year": 1760,
     "endYear": 1769,
     "displayDate": "1760s",
-    "headline": "By the 1760s, Elisha Amos was sharing a home in Edgartown with Rebecca Africa, with…",
-    "text": "By the 1760s, Elisha Amos was sharing a home in Edgartown with Rebecca Africa, with whom he remained until his death.",
+    "headline": "By the 1760s, Elisha Amos was sharing a home in Chilmark with Rebecca Africa, with…",
+    "text": "By the 1760s, Elisha Amos was sharing a home in Chilmark with Rebecca Africa, with whom he remained until his death.",
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
@@ -434,7 +434,7 @@
     "endYear": null,
     "displayDate": "1779",
     "headline": "Cornelius Bassett, the enslaver of Rebecca Amos and her daughter Nancy Michael, died…",
-    "text": "Cornelius Bassett, the enslaver of Rebecca Amos and her daughter Nancy Michael, died in 1779, after which Nancy, her brother, and likely her mother were sold to Joseph Allen of Tisbury.",
+    "text": "Cornelius Bassett, the enslaver of Rebecca Amos and her daughter Nancy Michael, died in 1779, after which Nancy, age seven, and her brother Pero, eighteen, were sold to Joseph Allen of Tisbury.",
     "chapter": "chapter1_homestead",
     "theme": "fugitivity_maritime",
     "figures": [
@@ -495,7 +495,7 @@
     "chapter": "chapter2_parsonage_schoolhouse",
     "theme": "land_guardianship",
     "figures": [
-      "Matthias Amos"
+      "Matthias Amos (fl. 1783)"
     ],
     "era": "early_republic",
     "secondaryThemes": [
@@ -512,7 +512,7 @@
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
-      "Solomon Attaquin",
+      "Solomon Attaquin (fl. 1786)",
       "Desire Mingo Attaquin"
     ],
     "era": "early_republic",
@@ -530,8 +530,9 @@
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
-      "Solomon Attaquin",
-      "Ezra Attaquin"
+      "Solomon Attaquin (fl. 1786)",
+      "Ezra Attaquin",
+      "Desire Mingo Attaquin"
     ],
     "era": "early_republic",
     "secondaryThemes": [
@@ -917,7 +918,8 @@
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
-      "Ezra Attaquin"
+      "Ezra Attaquin",
+      "Desire Mingo Attaquin"
     ],
     "era": "early_republic",
     "secondaryThemes": []
@@ -1051,7 +1053,8 @@
     "theme": "selfgov_revolt",
     "figures": [
       "Ezra Attaquin",
-      "Phineas Fish"
+      "Phineas Fish",
+      "Desire Mingo Attaquin"
     ],
     "era": "early_republic",
     "secondaryThemes": [
@@ -1097,12 +1100,12 @@
     "year": 1811,
     "endYear": null,
     "displayDate": "1811",
-    "headline": "Beulah Occouch (later Vanderhoop) and other Gay Head petitioners asked the…",
-    "text": "Beulah Occouch (later Vanderhoop) and other Gay Head petitioners asked the Massachusetts legislature to delay the appointment of a guardian to the town, arguing they had received no proper notice of pending petitions affecting their land, property, liberty, and privileges.",
+    "headline": "Beulah Occouch and other Gay Head petitioners asked the Massachusetts legislature to…",
+    "text": "Beulah Occouch and other Gay Head petitioners asked the Massachusetts legislature to delay the appointment of a guardian to the town, arguing they had received no proper notice of pending petitions affecting their land, property, liberty, and privileges.",
     "chapter": "chapter3_garret",
     "theme": "land_guardianship",
     "figures": [
-      "Beulah Vanderhoop"
+      "Beulah Occouch (fl. 1811–1815)"
     ],
     "era": "early_republic",
     "secondaryThemes": []
@@ -1179,7 +1182,7 @@
     "chapter": "chapter3_garret",
     "theme": "land_guardianship",
     "figures": [
-      "Beulah Vanderhoop",
+      "Beulah Occouch (fl. 1811–1815)",
       "Abraham Cooper",
       "Zachariah Howwaswee"
     ],
@@ -1203,11 +1206,11 @@
   },
   {
     "id": "e82",
-    "year": 1816,
+    "year": 1818,
     "endYear": null,
-    "displayDate": "1816",
-    "headline": "By 1816, John Milton Earle had moved to Worcester, Massachusetts, and begun working…",
-    "text": "By 1816, John Milton Earle had moved to Worcester, Massachusetts, and begun working alongside Anthony Chase at the Earle & Chase law firm.",
+    "displayDate": "1818",
+    "headline": "In 1818, John Milton Earle moved to Worcester, Massachusetts, where he later…",
+    "text": "In 1818, John Milton Earle moved to Worcester, Massachusetts, where he later partnered with Anthony Chase in publishing the Massachusetts Spy.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [
@@ -1320,13 +1323,13 @@
     "endYear": null,
     "displayDate": "July 21, 1820",
     "headline": "On July 21, 1820, the Committee of the Massachusetts House of Representatives…",
-    "text": "On July 21, 1820, the Committee of the Massachusetts House of Representatives approved Hannah Capen and Elizabeth Occouch's petition, authorizing the land's sale at auction under guardian Matthew Mayhew.",
+    "text": "On July 21, 1820, the Committee of the Massachusetts House of Representatives approved Hannah Capen and Elizabeth Occouch's petition, authorizing the land's sale at auction under guardian Matthew Mayhew Jr.",
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
       "Hannah Capen",
       "Elizabeth Occouch",
-      "Matthew Mayhew (missionary)"
+      "Matthew Mayhew Jr."
     ],
     "era": "indian_removal",
     "secondaryThemes": []
@@ -1561,11 +1564,11 @@
   },
   {
     "id": "e106",
-    "year": 1828,
+    "year": 1825,
     "endYear": null,
-    "displayDate": "1828",
-    "headline": "In 1828, John Milton Earle purchased the Worcester Spy newspaper, which he ran under…",
-    "text": "In 1828, John Milton Earle purchased the Worcester Spy newspaper, which he ran under his editorship as the Daily Spy.",
+    "displayDate": "by 1825",
+    "headline": "By 1825, John Milton Earle and Anthony Chase were publishing the Massachusetts Spy…",
+    "text": "By 1825, John Milton Earle and Anthony Chase were publishing the Massachusetts Spy in Worcester; Earle edited the paper until 1858 and in 1845 launched its daily edition, the Daily Spy.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [
@@ -1670,8 +1673,8 @@
     "year": 1830,
     "endYear": null,
     "displayDate": "1830s",
-    "headline": "William Vanderhoop, born in Holland of Dutch and Surinamese ancestry, first visited…",
-    "text": "William Vanderhoop, born in Holland of Dutch and Surinamese ancestry, first visited Gay Head aboard a merchant trading vessel and made his home there, later marrying Beulah Occouch Salisbury.",
+    "headline": "William Vanderhoop, a Dutch-speaking man from Surinam (Dutch Guiana), first visited…",
+    "text": "William Vanderhoop, a Dutch-speaking man from Surinam (Dutch Guiana), first visited Gay Head aboard a merchant trading vessel and made his home there, later marrying Beulah Occouch Salisbury.",
     "chapter": "chapter3_garret",
     "theme": "land_guardianship",
     "figures": [
@@ -1842,7 +1845,8 @@
     "theme": "selfgov_revolt",
     "figures": [
       "Ebenezer Attaquin",
-      "William Apess"
+      "William Apess",
+      "Ezra Attaquin"
     ],
     "era": "indian_removal",
     "secondaryThemes": []
@@ -2307,7 +2311,8 @@
     "chapter": "chapter2_parsonage_schoolhouse",
     "theme": "selfgov_revolt",
     "figures": [
-      "Ebenezer Attaquin"
+      "Ebenezer Attaquin",
+      "Solomon Attaquin"
     ],
     "era": "indian_removal",
     "secondaryThemes": []
@@ -2620,7 +2625,8 @@
     "chapter": "dissertation-seed-timeline",
     "theme": "land_guardianship",
     "figures": [
-      "Beulah Vanderhoop"
+      "Beulah Vanderhoop",
+      "William Vanderhoop"
     ],
     "era": "indian_removal",
     "secondaryThemes": []
@@ -3070,7 +3076,8 @@
     "chapter": "chapter3_garret",
     "theme": "fugitivity_maritime",
     "figures": [
-      "Beulah Vanderhoop"
+      "Beulah Vanderhoop",
+      "William Vanderhoop"
     ],
     "era": "reservation_era",
     "secondaryThemes": []
@@ -3451,9 +3458,9 @@
     "id": "e236",
     "year": 1869,
     "endYear": null,
-    "displayDate": "1869",
-    "headline": "The Massachusetts Indian Enfranchisement Act of 1869 extended voting rights to…",
-    "text": "The Massachusetts Indian Enfranchisement Act of 1869 extended voting rights to Indigenous communities across the state, except Mashpee and Gay Head, while dispersing communal tribal lands among individual landholders.",
+    "displayDate": "June 23, 1869",
+    "headline": "The Massachusetts Indian Enfranchisement Act (Acts of 1869, Chap. 463), passed June…",
+    "text": "The Massachusetts Indian Enfranchisement Act (Acts of 1869, Chap. 463), passed June 23, 1869, declared all Indians of the Commonwealth citizens, including those at Mashpee and Gay Head, and opened communally held tribal lands to division among individual owners.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [],
@@ -3478,8 +3485,8 @@
     "year": 1869,
     "endYear": null,
     "displayDate": "January 1869",
-    "headline": "In January 1869, newly inaugurated Massachusetts Governor William Claflin delivered…",
-    "text": "In January 1869, newly inaugurated Massachusetts Governor William Claflin delivered an inaugural address celebrating the recent Act to Enfranchise the Indians of the Commonwealth while questioning whether racial prejudice would complicate incorporating Mashpee and Gay Head.",
+    "headline": "In January 1869, newly inaugurated Massachusetts Governor William Claflin used his…",
+    "text": "In January 1869, newly inaugurated Massachusetts Governor William Claflin used his inaugural address to call the legal status of the Commonwealth's Indians a 'political anomaly' and to urge that they be made full citizens.",
     "chapter": "chapter4_meetinghouse",
     "theme": "selfgov_revolt",
     "figures": [
@@ -3553,8 +3560,8 @@
     "year": 1869,
     "endYear": null,
     "displayDate": "February 9, 1869",
-    "headline": "On February 9, 1869, Mashpee elder Solomon Attaquin told the legislative committee,…",
-    "text": "On February 9, 1869, Mashpee elder Solomon Attaquin told the legislative committee, 'I want to see the day that I am a citizen and a man,' while criticizing Governor Claflin's characterization of Mashpee non-proprietors.",
+    "headline": "On February 9, 1869, Mashpee elder Solomon Attaquin told the legislative committee…",
+    "text": "On February 9, 1869, Mashpee elder Solomon Attaquin told the legislative committee, 'I want to see the day that I am a citizen and man, as well as other men,' while criticizing Governor Claflin's characterization of Mashpee non-proprietors.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [
@@ -3568,9 +3575,9 @@
     "id": "e244",
     "year": 1869,
     "endYear": null,
-    "displayDate": "June 1869",
-    "headline": "In June 1869, Rodney French traveled to Gay Head to discuss enfranchisement and the…",
-    "text": "In June 1869, Rodney French traveled to Gay Head to discuss enfranchisement and the community's future relationship with the state, receiving a mixed response.",
+    "displayDate": "May 28, 1869",
+    "headline": "On May 28, 1869, Rodney French traveled to Gay Head to discuss enfranchisement and…",
+    "text": "On May 28, 1869, Rodney French traveled to Gay Head to discuss enfranchisement and the community's future relationship with the state, receiving a mixed response.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [
@@ -3583,9 +3590,9 @@
     "id": "e245",
     "year": 1869,
     "endYear": null,
-    "displayDate": "June 1869",
-    "headline": "In June 1869, Zaccheus Howwaswee, Deacon Simon Johnson, and Mrs",
-    "text": "In June 1869, Zaccheus Howwaswee, Deacon Simon Johnson, and Mrs. Jane Wamsley told Rodney French they preferred Gay Head remain under state guardianship rather than pursue enfranchisement.",
+    "displayDate": "May 28, 1869",
+    "headline": "On May 28, 1869, Zaccheus Howwaswee, Deacon Simon Johnson, and Mrs. Jane Wamsley…",
+    "text": "On May 28, 1869, Zaccheus Howwaswee, Deacon Simon Johnson, and Mrs. Jane Wamsley told Rodney French they preferred Gay Head remain under state guardianship rather than pursue enfranchisement.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [
@@ -3637,11 +3644,11 @@
   },
   {
     "id": "e249",
-    "year": 1870,
+    "year": 1869,
     "endYear": null,
-    "displayDate": "1870",
-    "headline": "In a report issued in 1870, Massachusetts Governor William Claflin described…",
-    "text": "In a report issued in 1870, Massachusetts Governor William Claflin described Mashpee's mixed-race population, claiming intermarriage had 'transformed' foreigners into Indians and nearly obliterated 'all traces of the Indian' among the tribe.",
+    "displayDate": "January 1869",
+    "headline": "In his January 1869 inaugural address, Massachusetts Governor William Claflin…",
+    "text": "In his January 1869 inaugural address, Massachusetts Governor William Claflin described Mashpee's mixed-race population, claiming intermarriage had 'transformed' foreigners into Indians and nearly obliterated 'all traces of the Indian' among the tribe.",
     "chapter": "chapter4_meetinghouse",
     "theme": "land_guardianship",
     "figures": [
@@ -3727,8 +3734,9 @@
     "chapter": "chapter1_homestead",
     "theme": "land_guardianship",
     "figures": [
-      "Solomon Attaquin",
-      "Ezra Attaquin"
+      "Solomon Attaquin (fl. 1786)",
+      "Ezra Attaquin",
+      "Desire Mingo Attaquin"
     ],
     "era": "reservation_era",
     "secondaryThemes": [
@@ -3753,8 +3761,8 @@
     "year": 1876,
     "endYear": null,
     "displayDate": "1876",
-    "headline": "In 1876, Mary Cleggett became the first Black graduate of Lawrence College and…",
-    "text": "In 1876, Mary Cleggett became the first Black graduate of Lawrence College and delivered a Centennial address to her all-White class reflecting on slavery's legacy across the span from 1620 to 1876.",
+    "headline": "In 1876, Mary Cleggett became the first Black graduate of Lawrence University and…",
+    "text": "In 1876, Mary Cleggett became the first Black graduate of Lawrence University and delivered a Centennial address to her all-White class reflecting on slavery's legacy across the span from 1620 to 1876.",
     "chapter": "chapter4_meetinghouse",
     "theme": "land_guardianship",
     "figures": [
@@ -3795,9 +3803,9 @@
     "id": "e260",
     "year": 1883,
     "endYear": null,
-    "displayDate": "1883",
-    "headline": "In 1883, Mary Cleggett moved to Fairfield, Arkansas, to teach and met her future…",
-    "text": "In 1883, Mary Cleggett moved to Fairfield, Arkansas, to teach and met her future husband, Edwin DeVries Vanderhoop.",
+    "displayDate": "March 1883",
+    "headline": "In March 1883, Mary Cleggett married Edwin DeVries Vanderhoop at Pine Bluff…",
+    "text": "In March 1883, Mary Cleggett married Edwin DeVries Vanderhoop at Pine Bluff, Arkansas, where both were teaching; the 1880 census already lists them in the same Pine Bluff household.",
     "chapter": "chapter4_meetinghouse",
     "theme": "land_guardianship",
     "figures": [
@@ -3827,8 +3835,8 @@
     "year": 1887,
     "endYear": null,
     "displayDate": "1887",
-    "headline": "Congress passed the Dawes Act in 1887, severing communal Indigenous land ownership…",
-    "text": "Congress passed the Dawes Act in 1887, severing communal Indigenous land ownership in Indian Territory by allotting lands to individuals rather than tribes.",
+    "headline": "Congress passed the Dawes Act in 1887, breaking up communally held reservation lands…",
+    "text": "Congress passed the Dawes Act in 1887, breaking up communally held reservation lands by allotting them to individuals rather than tribes.",
     "chapter": "chapter4_meetinghouse",
     "theme": "race_enfranchise",
     "figures": [],
@@ -3960,7 +3968,8 @@
     "theme": "fugitivity_maritime",
     "figures": [
       "Beulah Vanderhoop",
-      "Netta Vanderhoop"
+      "Netta Vanderhoop",
+      "William Vanderhoop"
     ],
     "era": "enfranchisement_revitalization",
     "secondaryThemes": [
@@ -3995,36 +4004,6 @@
     "theme": "memory_return",
     "figures": [
       "Daniel Tompkins"
-    ],
-    "era": "enfranchisement_revitalization",
-    "secondaryThemes": []
-  },
-  {
-    "id": "e274",
-    "year": 1904,
-    "endYear": null,
-    "displayDate": "1904",
-    "headline": "Mary Cleggett Vanderhoop publishes her \"History of the Gay Head Indians.\"",
-    "text": "Mary Cleggett Vanderhoop publishes her \"History of the Gay Head Indians.\"",
-    "chapter": "dissertation-seed-timeline",
-    "theme": "memory_return",
-    "figures": [
-      "Mary Cleggett Vanderhoop"
-    ],
-    "era": "enfranchisement_revitalization",
-    "secondaryThemes": []
-  },
-  {
-    "id": "e275",
-    "year": 1904,
-    "endYear": null,
-    "displayDate": "1904",
-    "headline": "Mary Cleggett Vanderhoop published 'The Gay Head Indians: Their History and…",
-    "text": "Mary Cleggett Vanderhoop published 'The Gay Head Indians: Their History and Traditions' in the New Bedford Evening Standard in 1904, interrogating myths of European discovery of Martha's Vineyard.",
-    "chapter": "chapter1_homestead",
-    "theme": "memory_return",
-    "figures": [
-      "Mary Cleggett Vanderhoop"
     ],
     "era": "enfranchisement_revitalization",
     "secondaryThemes": []
@@ -4084,7 +4063,7 @@
     "endYear": null,
     "displayDate": "July 16, 1904",
     "headline": "On July 16, 1904, the New Bedford Evening Standard published the first installment…",
-    "text": "On July 16, 1904, the New Bedford Evening Standard published the first installment of Mary Amelia Cleggett Vanderhoop's series 'The Gay Head Indians: Their History and Traditions.'",
+    "text": "On July 16, 1904, the New Bedford Evening Standard published the first installment of Mary Amelia Cleggett Vanderhoop's series 'The Gay Head Indians: Their History and Traditions,' which interrogated myths of European discovery of Martha's Vineyard.",
     "chapter": "chapter4_meetinghouse",
     "theme": "memory_return",
     "figures": [
@@ -4155,11 +4134,11 @@
   },
   {
     "id": "e284",
-    "year": 1908,
+    "year": 1907,
     "endYear": null,
-    "displayDate": "1908",
-    "headline": "Mary Cleggett Vanderhoop, Beulah Vanderhoop's daughter-in-law, became postmaster in…",
-    "text": "Mary Cleggett Vanderhoop, Beulah Vanderhoop's daughter-in-law, became postmaster in Gay Head in 1908.",
+    "displayDate": "August 13, 1907",
+    "headline": "On August 13, 1907, Mary Cleggett Vanderhoop, Beulah Vanderhoop's daughter-in-law…",
+    "text": "On August 13, 1907, Mary Cleggett Vanderhoop, Beulah Vanderhoop's daughter-in-law, became postmaster of Gay Head.",
     "chapter": "chapter3_garret",
     "theme": "memory_return",
     "figures": [
@@ -4308,27 +4287,29 @@
   },
   {
     "id": "e294",
-    "year": 1974,
+    "year": 1977,
     "endYear": null,
-    "displayDate": "1974",
-    "headline": "During the trial, attorney Allan van Gestel scrutinized a 1974 list of Mashpee…",
-    "text": "During the trial, attorney Allan van Gestel scrutinized a 1974 list of Mashpee residents—including Solomon and Cynthia Attaquin and William H. Butler and Sarah Butler—dissecting names and racial categories to challenge Mashpee tribal membership claims.",
+    "displayDate": "1977",
+    "headline": "During the 1977 trial, attorney Allan van Gestel scrutinized John Milton Earle's…",
+    "text": "During the 1977 trial, attorney Allan van Gestel scrutinized John Milton Earle's 1859 enumeration of Mashpee residents—including Solomon and Cynthia Attaquin and William H. Butler and Sarah Butler—dissecting names and racial categories to challenge Mashpee tribal membership claims.",
     "chapter": "conclusion",
     "theme": "memory_return",
     "figures": [
       "Cynthia Attaquin",
-      "Allan van Gestel"
+      "Allan van Gestel",
+      "Solomon Attaquin",
+      "John Milton Earle"
     ],
     "era": "enfranchisement_revitalization",
     "secondaryThemes": []
   },
   {
     "id": "e295",
-    "year": 1977,
+    "year": 1979,
     "endYear": 1979,
-    "displayDate": "1977",
-    "headline": "Mashpee Tribe v. New Seabury Corp",
-    "text": "Mashpee Tribe v. New Seabury Corp. is dismissed by the Supreme Court on the basis that the tribe ceased to exist in 1869.",
+    "displayDate": "February 13, 1979",
+    "headline": "On February 13, 1979, the U.S. Court of Appeals for the First Circuit affirmed the…",
+    "text": "On February 13, 1979, the U.S. Court of Appeals for the First Circuit affirmed the judgment against the Mashpee in Mashpee Tribe v. New Seabury Corp. (592 F.2d 575), upholding the jury's findings that the Mashpee were not a tribe on June 23, 1869, or when the suit was filed in 1976.",
     "chapter": "dissertation-seed-timeline",
     "theme": "memory_return",
     "figures": [],
@@ -4456,11 +4437,11 @@
   },
   {
     "id": "e304",
-    "year": 2005,
+    "year": 2006,
     "endYear": null,
-    "displayDate": "2005",
-    "headline": "The Gay Head home shared by Beulah Occouch Vanderhoop's family was converted into…",
-    "text": "The Gay Head home shared by Beulah Occouch Vanderhoop's family was converted into the Aquinnah Cultural Center.",
+    "displayDate": "2006",
+    "headline": "In 2006, the Edwin DeVries Vanderhoop Homestead in Aquinnah, built by Beulah…",
+    "text": "In 2006, the Edwin DeVries Vanderhoop Homestead in Aquinnah, built by Beulah Vanderhoop's son Edwin around 1890, opened as the Aquinnah Cultural Center.",
     "chapter": "preface_intro",
     "theme": "land_guardianship",
     "figures": [
@@ -4506,8 +4487,8 @@
     "year": 2024,
     "endYear": null,
     "displayDate": "September 2024",
-    "headline": "By September 2024, Martha's Vineyard artist Barney Zeitz announced a full-body…",
-    "text": "By September 2024, Martha's Vineyard artist Barney Zeitz announced a full-body sculpture of Rebecca Amos to stand alongside her plaque at Great Rock Bight Preserve in Chilmark.",
+    "headline": "In September 2024, artist Barney Zeitz and historian Elaine Weintraub previewed…",
+    "text": "In September 2024, artist Barney Zeitz and historian Elaine Weintraub previewed Zeitz's seven-foot metal sculpture of Rebecca Amos, to be unveiled at Native Earth Teaching Farm in Chilmark that October.",
     "chapter": "conclusion",
     "theme": "memory_return",
     "figures": [
