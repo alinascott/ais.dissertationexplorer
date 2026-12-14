@@ -214,6 +214,8 @@
   .era-band-label{ font-size:9.5px; font-weight:700; fill:var(--muted); text-transform:uppercase; letter-spacing:.04em; cursor:help; }
   .event-dot{ cursor:pointer; stroke:#fff; stroke-width:1.4px; transition:opacity .15s ease; }
   .event-dot.dim{ opacity:.10; }
+  .event-dot:focus-visible{ outline:none; stroke:#111; stroke-width:3px; }
+  .fig-row-item:focus-visible, .ev-row:focus-visible, .fig-cooccur .chip:focus-visible, .lane-label:focus-visible{ outline:2px solid var(--fig-accent); outline-offset:2px; }
   .event-range{ stroke-width:4; stroke-linecap:round; opacity:.3; }
   .connector{ fill:none; stroke-width:1.7; opacity:.7; pointer-events:none; }
   .tooltip{
@@ -842,26 +844,51 @@ function openImageViewer(src, alt, caption){
   dlg.addEventListener('click', ev => { if(ev.target === dlg) dlg.close(); });
 })();
 
+// Fetch a data file, failing on HTTP errors (a 404 page is not JSON).
+function getJSON(url){
+  return fetch(url).then(r => {
+    if(!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+    return r.json();
+  });
+}
+function showLoadError(err){
+  let banner = document.getElementById('loading-banner');
+  if(!banner){
+    banner = document.createElement('div');
+    banner.id = 'loading-banner';
+    document.body.insertBefore(banner, document.querySelector('.hero-banner'));
+  }
+  banner.classList.add('error');
+  banner.innerHTML = 'Could not load timeline data (' + String(err.message).replace(/[&<>]/g, '') + '). If you opened this file '
+    + 'directly from disk (a file:// URL), your browser blocks it from fetching the data/ '
+    + 'JSON files. Serve the folder instead — e.g. run &quot;python3 -m http.server&quot; here and '
+    + 'open http://localhost:8000/, or view it via GitHub Pages.';
+  console.error(err);
+}
+// Each load gets a number; a slower, older load that finishes after a newer
+// one (quick switching between views) is dropped instead of drawn.
+let loadSeq = 0;
 async function init(){
   const dropdown = document.getElementById('dataset-select');
-  dropdown.addEventListener('change', async (e) => {
-    if(e.target.value === 'vanderhoop'){ loadVanderhoop(); }
-    else { loadMain(); }
+  dropdown.addEventListener('change', (e) => {
+    (e.target.value === 'vanderhoop' ? loadVanderhoop() : loadMain()).catch(showLoadError);
   });
   setupFiltersPanel();
-  loadMain();
+  await loadMain();
 }
 
 async function loadMain(){
+  const seq = ++loadSeq;
   const [EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOCATIONS, EVENT_LOCATIONS] = await Promise.all([
-    fetch('data/events.json').then(r => r.json()),
-    fetch('data/figures.json').then(r => r.json()),
-    fetch('data/chapters.json').then(r => r.json()),
-    fetch('data/eras.json').then(r => r.json()),
-    fetch('data/themes.json').then(r => r.json()),
-    fetch('data/locations.json').then(r => r.json()),
-    fetch('data/main-event-locations.json').then(r => r.json()),
+    getJSON('data/events.json'),
+    getJSON('data/figures.json'),
+    getJSON('data/chapters.json'),
+    getJSON('data/eras.json'),
+    getJSON('data/themes.json'),
+    getJSON('data/locations.json'),
+    getJSON('data/main-event-locations.json'),
   ]);
+  if(seq !== loadSeq) return;
   renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOCATIONS, EVENT_LOCATIONS);
 }
 
@@ -877,14 +904,16 @@ const VANDERHOOP_FIGURES = [
   'Helen Vanderhoop Manning'
 ];
 async function loadVanderhoop(){
+  const seq = ++loadSeq;
   const [ALL_EVENTS, CHAPTER_META, ERAS, THEMES_RAW, LOCATIONS, ALL_EVENT_LOCATIONS] = await Promise.all([
-    fetch('data/events.json').then(r => r.json()),
-    fetch('data/chapters.json').then(r => r.json()),
-    fetch('data/eras.json').then(r => r.json()),
-    fetch('data/themes.json').then(r => r.json()),
-    fetch('data/locations.json').then(r => r.json()),
-    fetch('data/main-event-locations.json').then(r => r.json()),
+    getJSON('data/events.json'),
+    getJSON('data/chapters.json'),
+    getJSON('data/eras.json'),
+    getJSON('data/themes.json'),
+    getJSON('data/locations.json'),
+    getJSON('data/main-event-locations.json'),
   ]);
+  if(seq !== loadSeq) return;
   const EVENTS = ALL_EVENTS.filter(e => (e.figures || []).some(f => VANDERHOOP_FIGURES.includes(f)));
   const EVENT_LOCATIONS = {};
   EVENTS.forEach(e => { EVENT_LOCATIONS[e.id] = ALL_EVENT_LOCATIONS[e.id] || []; });
@@ -897,6 +926,11 @@ async function loadVanderhoop(){
 }
 
 function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOCATIONS, EVENT_LOCATIONS){
+  // Make a d3 selection behave like a button for keyboard users.
+  function keyActivate(sel, fn){
+    return sel.attr('tabindex', 0).attr('role', 'button')
+      .on('keydown.activate', function(ev, d){ if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); fn.call(this, ev, d); } });
+  }
   clearInterval(strollTimer); strollTimer = null;
   // Switching datasets (Main / Vanderhoop) leaves any previously-selected event's
   // detail panel stale otherwise.
@@ -931,7 +965,9 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
   const figMap = new Map(FIGURES.map(f => [f.name, f]));
   const idMap = new Map(EVENTS.map(e => [e.id, e]));
 
-  let state = { hiddenChapters: new Set(), hiddenEras: new Set(), hiddenLocations: new Set(), theme: null, figure: null, selected: null, search: "" };
+  // The search box isn't rebuilt on a view switch, so carry its text into the new view.
+  let state = { hiddenChapters: new Set(), hiddenEras: new Set(), hiddenLocations: new Set(), theme: null, figure: null, selected: null,
+    search: document.getElementById('search-input').value.trim().toLowerCase() };
 
   const datedEvents = EVENTS.filter(e => typeof e.year === 'number');
   const allEvents = [...datedEvents].sort((a,b)=>a.year-b.year);
@@ -981,7 +1017,8 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
   // An event with no matched location always passes this filter; an event
   // tagged with locations is hidden only once every one of its locations is
   // toggled off (see passesFilters below).
-  const LOCATION_ORDER = Object.keys(LOCATIONS);
+  const usedLocations = new Set(EVENTS.flatMap(e => EVENT_LOCATIONS[e.id] || []));
+  const LOCATION_ORDER = Object.keys(LOCATIONS).filter(id => usedLocations.has(id));
   const locationLegend = d3.select('#location-legend');
   locationLegend.selectAll('*:not(.legend-label)').remove();
   LOCATION_ORDER.forEach(locId=>{
@@ -1120,7 +1157,9 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
       .on('click', () => {
         const chip = document.querySelector(`#chapter-legend .chip[data-chapter="${ch}"]`);
         toggleChapter(ch, chip);
-      });
+      })
+      .attr('aria-label', `Show or hide ${meta.short}`);
+    keyActivate(lbl, () => toggleChapter(ch, document.querySelector(`#chapter-legend .chip[data-chapter="${ch}"]`)));
     lbl.append('circle').attr('cx', 5).attr('cy', -4).attr('r', 5).attr('fill', meta.color);
     lbl.append('text').attr('x', 16).attr('y', 0).text(meta.short);
     lbl.append('text').attr('class','lane-count').attr('x', 16).attr('y', 13).text(`${L.count} event${L.count===1?'':'s'}`);
@@ -1168,7 +1207,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     const bands = ERA_ORDER.map(id=>{
       const meta = ERA_META[id];
       const y0 = meta.yearStart == null ? dLo : Math.max(meta.yearStart, dLo);
-      const y1 = meta.yearEnd == null ? dHi : Math.min(meta.yearEnd, dHi);
+      const y1 = meta.yearEnd == null ? dHi : Math.min(meta.yearEnd + 1, dHi);
       return { id, meta, y0, y1 };
     }).filter(b => b.y1 > b.y0 && !state.hiddenEras.has(b.id));
 
@@ -1326,7 +1365,12 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
       });
     });
 
+    const seenCoords = new Map();
     byLocation.forEach(({ loc, events: evs }, locId) => {
+      const key = `${loc.lat},${loc.lon}`;
+      const dup = seenCoords.get(key) || 0;
+      seenCoords.set(key, dup + 1);
+      const latLng = [loc.lat + dup * 0.012, loc.lon + dup * 0.016];
       const anyActive = evs.some(ev => !isDimmed(ev));
       const count = evs.length;
       const radius = 6 + Math.sqrt(count) * 3;
@@ -1339,7 +1383,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
       const topChapter = Object.entries(chapterCounts).sort((a, b) => b[1] - a[1])[0][0];
       const fillColor = (CHAPTER_META[topChapter] && CHAPTER_META[topChapter].color) || '#0f766e';
 
-      const marker = L.circleMarker([loc.lat, loc.lon], {
+      const marker = L.circleMarker(latLng, {
         radius,
         color: '#fff',
         weight: 1.4,
@@ -1422,10 +1466,11 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     }));
 
     const note = document.getElementById('map-filter-note');
+    const undatedShown = visible.filter(ev => typeof ev.year !== 'number').length;
     const filtered = state.hiddenChapters.size || state.hiddenEras.size || state.hiddenLocations.size || state.search || state.theme || state.figure;
     note.innerHTML = filtered
       ? `Showing ${visible.length} of ${EVENTS.length} events: the filters, search or highlight chosen in Timeline Explorer apply here too.<br><button type="button" id="map-adjust">Adjust filters</button>`
-      : `Showing all ${visible.length} events. Filters chosen in Timeline Explorer also apply to this map.`;
+      : `Showing all ${visible.length} events${undatedShown ? ` (${undatedShown} undated, so not on the timeline)` : ''}. Filters chosen in Timeline Explorer also apply to this map.`;
     const adjust = document.getElementById('map-adjust');
     if(adjust) adjust.addEventListener('click', () => goToSection('timeline-explorer', 'controls-panel'));
   }
@@ -1553,7 +1598,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
   }
   document.getElementById('filters-clear').onclick = clearAllFilters;
 
-  function render(){
+  function render(opts = {}){
     renderActiveFilters();
     renderGaps();
     renderEraBands();
@@ -1562,7 +1607,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     // The map isn't limited to dated events the way the timeline dots are (a few
     // events, like an undated origin story, still have a real place attached), so
     // it filters the full EVENTS list rather than the year-only allEvents list.
-    renderMap(EVENTS.filter(passesFilters));
+    if(!opts.skipMap) renderMap(EVENTS.filter(passesFilters));
 
     const ranged = visible.filter(d=>d.endYear);
     const rbars = gDots.selectAll('.event-range').data(ranged, d=>d.id);
@@ -1583,6 +1628,12 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
       })
       .on('mouseleave', ()=> tooltip.style('opacity',0))
       .on('click', (ev,d)=> { stopStroll(); selectEvent(d); })
+      .on('focus', (ev,d)=> { const r = ev.target.getBoundingClientRect();
+        tooltip.style('opacity',1).style('left', (r.right+8)+'px').style('top', (r.bottom+4)+'px')
+          .html(`<b>${d.headline}</b>${d.displayDate} · ${CHAPTER_META[d.chapter].short}`); })
+      .on('blur', ()=> tooltip.style('opacity',0))
+      .call(sel => keyActivate(sel, (ev,d)=> { stopStroll(); selectEvent(d); }))
+      .attr('aria-label', d => `${d.displayDate}: ${d.headline}`)
       .merge(dots)
       .attr('cx', d=>xScale(d.year))
       .attr('cy', d=>yFor(d))
@@ -1633,7 +1684,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     `);
     d3.selectAll('#detail .fig-chip').on('click', function(){
       selectFigure(d3.select(this).attr('data-fig'));
-    });
+    }).call(sel => keyActivate(sel, function(){ selectFigure(d3.select(this).attr('data-fig')); }));
     renderMapSelected(d);
     // If zooming has put this dot off-screen, slide the timeline (same zoom
     // level) so the dot is in the middle, then open the popover beside it.
@@ -1719,9 +1770,10 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     .on('zoom', (ev)=>{
       xScale = ev.transform.rescaleX(xScale0);
       updateAxis();
-      render();
+      render({ skipMap: true });
       if(!brushing) syncBrush(ev.transform);
     });
+  svg.property('__zoom', d3.zoomIdentity);
   svg.call(zoomBehavior);
 
   d3.select('#zoom-in').on('click', ()=> svg.transition().call(zoomBehavior.scaleBy, 1.5));
@@ -1757,7 +1809,8 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     const list = host.append('div').attr('class','fig-list');
     const rows = list.selectAll('.fig-row-item').data(FIGURES).enter().append('div')
       .attr('class','fig-row-item')
-      .on('click', (ev,d)=> selectFigure(d.name));
+      .on('click', (ev,d)=> selectFigure(d.name))
+      .call(sel => keyActivate(sel, (ev,d)=> selectFigure(d.name)));
     rows.append('span').text(d=>d.name);
     rows.append('span').attr('class','cnt').text(d=>d.count);
   }
@@ -1787,7 +1840,8 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
       fig.coOccurs.forEach(c=>{
         cooc.append('span').attr('class','chip').style('--k','#db2777')
           .html(`<span class="dot" style="background:var(--fig-accent)"></span>${c.name} (${c.count})`)
-          .on('click', ()=> selectFigure(c.name));
+          .on('click', ()=> selectFigure(c.name))
+          .call(sel => keyActivate(sel, ()=> selectFigure(c.name)));
       });
     }
 
@@ -1795,10 +1849,12 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     evList.append('div').style('font-size','.72rem').style('text-transform','uppercase').style('letter-spacing','.05em')
       .style('color','var(--muted)').style('font-weight','700').style('margin-bottom','6px').text('Timeline');
     fig.events.map(id=>idMap.get(id)).filter(Boolean).sort((a,b)=>(a.year??0)-(b.year??0)).forEach(ev=>{
-      const row = evList.append('div').attr('class','ev-row').on('click', ()=> {
+      const openEv = ()=> {
         stopStroll(); selectEvent(ev);
         goToSection('timeline-explorer', 'chart-panel');
-      });
+      };
+      const row = evList.append('div').attr('class','ev-row').on('click', openEv)
+        .call(sel => keyActivate(sel, openEv));
       row.append('span').attr('class','ev-year').text(ev.displayDate);
       row.append('span').text(ev.headline);
     });
@@ -1936,7 +1992,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     const all = host.querySelector('[data-act="all"]');
     if(all) all.addEventListener('click', () => { showAllChapters(); renderSynthesis(); });
   }
-  (SYNTHESIS ? Promise.resolve(SYNTHESIS) : fetch('data/chapter-synthesis.json').then(r => r.json()))
+  (SYNTHESIS ? Promise.resolve(SYNTHESIS) : getJSON('data/chapter-synthesis.json'))
     .then(data => { SYNTHESIS = data; renderSynthesis(); })
     .catch(() => { document.getElementById('synthesis').textContent = 'Chapter synthesis could not be loaded.'; });
 
@@ -1982,7 +2038,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
           title="${link.confidence === 'possible' ? 'Possible match — ' : ''}${n} event${n===1?'':'s'} in the dissertation">${esc(s.name)}${mk}${nt}</button>`;
       }).join('');
       return `<div class="pet-group">
-        <h4>${esc(g.label)}<span class="pg-count">${g.signers.length} names</span></h4>
+        <h4>${esc(g.label)}<span class="pg-count">${g.signers.length} names${g.countNote ? noteRef(g.countNote) : ''}</span></h4>
         ${g.intro ? `<p class="pg-intro">“${withNotes(g.intro)}”</p>` : ''}
         <div class="pet-names">${names || `<span class="pet-empty">${petitionState.query ? 'No matching names.' : 'No one on this list appears in the dissertation.'}</span>`}</div>
         ${!petitionState.query && petitionState.onlyLinked ? `<button type="button" class="pet-expand" data-group="${g.id}" aria-expanded="${expanded}">
@@ -2115,7 +2171,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
     const close = host.querySelector('[data-close]');
     if(close) close.addEventListener('click', () => { petitionState.active = null; renderPetition(); });
   }
-  (PETITION ? Promise.resolve(PETITION) : fetch('data/petition-1834.json').then(r => r.json()))
+  (PETITION ? Promise.resolve(PETITION) : getJSON('data/petition-1834.json'))
     .then(data => {
       PETITION = data;
       setCount('signers', data.groups.reduce((n, g) => n + g.signers.length, 0));
@@ -2130,19 +2186,7 @@ function renderTimelineWith(EVENTS, FIGURES, CHAPTER_META, ERAS, THEMES_RAW, LOC
   if (banner) banner.remove();
 }
 
-init().catch(err => {
-  const banner = document.getElementById('loading-banner');
-  const msg = 'Could not load timeline data (' + err.message + '). If you opened this file '
-    + 'directly from disk (a file:// URL), your browser blocks it from fetching the data/ '
-    + 'JSON files. Serve the folder instead — e.g. run &quot;python3 -m http.server&quot; here and '
-    + 'open http://localhost:8000/, or view it via GitHub Pages.';
-  if (banner) {
-    banner.classList.add('error');
-    banner.textContent = '';
-    banner.innerHTML = msg;
-  }
-  console.error(err);
-});
+init().catch(showLoadError);
 </script>
 </body>
 </html>

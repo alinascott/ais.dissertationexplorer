@@ -2,49 +2,48 @@
   {
     "id": "fig-solomon-attaquin",
     "name": "Solomon Attaquin",
-    "count": 17,
+    "count": 16,
     "events": [
-      "e35",
-      "e36",
       "e78",
       "e147",
       "e148",
       "e154",
+      "e155",
       "e156",
       "e157",
       "e171",
       "e172",
       "e216",
       "e243",
-      "e255",
       "e269",
       "e270",
       "e280",
-      "e292"
+      "e292",
+      "e294"
     ],
     "coOccurs": [
       {
-        "name": "Ezra Attaquin",
-        "count": 2
-      },
-      {
         "name": "Cynthia Attaquin",
-        "count": 2
+        "count": 3
       },
       {
         "name": "John Conet",
         "count": 2
       },
       {
-        "name": "Desire Mingo Attaquin",
-        "count": 1
-      },
-      {
         "name": "Ebenezer Attaquin",
-        "count": 1
+        "count": 2
       },
       {
         "name": "William Claflin",
+        "count": 1
+      },
+      {
+        "name": "Allan van Gestel",
+        "count": 1
+      },
+      {
+        "name": "John Milton Earle",
         "count": 1
       }
     ]
@@ -78,49 +77,9 @@
       {
         "name": "Phineas Fish",
         "count": 1
-      }
-    ]
-  },
-  {
-    "id": "fig-beulah-vanderhoop",
-    "name": "Beulah Vanderhoop",
-    "count": 11,
-    "events": [
-      "e75",
-      "e80",
-      "e113",
-      "e177",
-      "e178",
-      "e208",
-      "e271",
-      "e284",
-      "e289",
-      "e304",
-      "e302"
-    ],
-    "coOccurs": [
-      {
-        "name": "William Vanderhoop",
-        "count": 2
       },
       {
-        "name": "Netta Vanderhoop",
-        "count": 2
-      },
-      {
-        "name": "Abraham Cooper",
-        "count": 1
-      },
-      {
-        "name": "Zachariah Howwaswee",
-        "count": 1
-      },
-      {
-        "name": "Mary Cleggett Vanderhoop",
-        "count": 1
-      },
-      {
-        "name": "Charles Vanderhoop",
+        "name": "Ezra Attaquin",
         "count": 1
       }
     ]
@@ -128,7 +87,7 @@
   {
     "id": "fig-john-milton-earle",
     "name": "John Milton Earle",
-    "count": 10,
+    "count": 11,
     "events": [
       "e48",
       "e82",
@@ -139,46 +98,58 @@
       "e218",
       "e219",
       "e220",
-      "e268"
+      "e268",
+      "e294"
     ],
     "coOccurs": [
       {
         "name": "Nathaniel P. Banks",
         "count": 1
+      },
+      {
+        "name": "Cynthia Attaquin",
+        "count": 1
+      },
+      {
+        "name": "Allan van Gestel",
+        "count": 1
+      },
+      {
+        "name": "Solomon Attaquin",
+        "count": 1
       }
     ]
   },
   {
-    "id": "fig-mary-cleggett-vanderhoop",
-    "name": "Mary Cleggett Vanderhoop",
-    "count": 10,
+    "id": "fig-beulah-vanderhoop",
+    "name": "Beulah Vanderhoop",
+    "count": 9,
     "events": [
-      "e0",
-      "e252",
-      "e257",
-      "e260",
-      "e274",
-      "e275",
-      "e276",
-      "e279",
+      "e113",
+      "e177",
+      "e178",
+      "e208",
+      "e271",
       "e284",
-      "e291"
+      "e289",
+      "e302",
+      "e304"
     ],
     "coOccurs": [
       {
-        "name": "Edwin DeVries Vanderhoop",
+        "name": "William Vanderhoop",
+        "count": 5
+      },
+      {
+        "name": "Netta Vanderhoop",
+        "count": 2
+      },
+      {
+        "name": "Mary Cleggett Vanderhoop",
         "count": 1
       },
       {
-        "name": "William Claflin",
-        "count": 1
-      },
-      {
-        "name": "Beulah Vanderhoop",
-        "count": 1
-      },
-      {
-        "name": "Bathsheba Occouch",
+        "name": "Charles Vanderhoop",
         "count": 1
       }
     ]
@@ -208,11 +179,48 @@
         "count": 1
       },
       {
+        "name": "Desire Mingo Attaquin",
+        "count": 1
+      },
+      {
         "name": "Blind Joe Amos",
         "count": 1
       },
       {
         "name": "William Apess",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "fig-mary-cleggett-vanderhoop",
+    "name": "Mary Cleggett Vanderhoop",
+    "count": 8,
+    "events": [
+      "e0",
+      "e252",
+      "e257",
+      "e260",
+      "e276",
+      "e279",
+      "e284",
+      "e291"
+    ],
+    "coOccurs": [
+      {
+        "name": "Edwin DeVries Vanderhoop",
+        "count": 1
+      },
+      {
+        "name": "William Claflin",
+        "count": 1
+      },
+      {
+        "name": "Beulah Vanderhoop",
+        "count": 1
+      },
+      {
+        "name": "Bathsheba Occouch",
         "count": 1
       }
     ]
@@ -284,6 +292,33 @@
     ]
   },
   {
+    "id": "fig-desire-mingo-attaquin",
+    "name": "Desire Mingo Attaquin",
+    "count": 6,
+    "events": [
+      "e24",
+      "e35",
+      "e36",
+      "e63",
+      "e72",
+      "e255"
+    ],
+    "coOccurs": [
+      {
+        "name": "Ezra Attaquin",
+        "count": 4
+      },
+      {
+        "name": "Solomon Attaquin (fl. 1786)",
+        "count": 3
+      },
+      {
+        "name": "Phineas Fish",
+        "count": 1
+      }
+    ]
+  },
+  {
     "id": "fig-elisha-amos",
     "name": "Elisha Amos",
     "count": 5,
@@ -330,11 +365,11 @@
         "count": 1
       },
       {
-        "name": "Bathsheba Wickett",
+        "name": "Hannah Pocknet",
         "count": 1
       },
       {
-        "name": "Hannah Pocknet",
+        "name": "Bathsheba Wickett",
         "count": 1
       }
     ]
@@ -374,11 +409,11 @@
     ],
     "coOccurs": [
       {
-        "name": "Cynthia Attaquin",
+        "name": "Solomon Attaquin",
         "count": 2
       },
       {
-        "name": "Solomon Attaquin",
+        "name": "Cynthia Attaquin",
         "count": 2
       }
     ]
@@ -423,6 +458,10 @@
       },
       {
         "name": "Solomon Attaquin",
+        "count": 2
+      },
+      {
+        "name": "Ezra Attaquin",
         "count": 1
       }
     ]
@@ -430,17 +469,82 @@
   {
     "id": "fig-matthew-mayhew-jr",
     "name": "Matthew Mayhew Jr.",
-    "count": 4,
+    "count": 5,
     "events": [
       "e19",
       "e56",
       "e57",
+      "e90",
       "e150"
     ],
     "coOccurs": [
       {
         "name": "Zachariah Howwaswee",
         "count": 2
+      },
+      {
+        "name": "Hannah Capen",
+        "count": 1
+      },
+      {
+        "name": "Elizabeth Occouch",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "fig-ezra-attaquin",
+    "name": "Ezra Attaquin",
+    "count": 5,
+    "events": [
+      "e36",
+      "e63",
+      "e72",
+      "e124",
+      "e255"
+    ],
+    "coOccurs": [
+      {
+        "name": "Desire Mingo Attaquin",
+        "count": 4
+      },
+      {
+        "name": "Solomon Attaquin (fl. 1786)",
+        "count": 2
+      },
+      {
+        "name": "Phineas Fish",
+        "count": 1
+      },
+      {
+        "name": "Ebenezer Attaquin",
+        "count": 1
+      },
+      {
+        "name": "William Apess",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "fig-william-vanderhoop",
+    "name": "William Vanderhoop",
+    "count": 5,
+    "events": [
+      "e113",
+      "e177",
+      "e178",
+      "e208",
+      "e271"
+    ],
+    "coOccurs": [
+      {
+        "name": "Beulah Vanderhoop",
+        "count": 5
+      },
+      {
+        "name": "Netta Vanderhoop",
+        "count": 1
       }
     ]
   },
@@ -476,11 +580,11 @@
         "count": 1
       },
       {
-        "name": "Abraham Cooper",
+        "name": "Beulah Occouch (fl. 1811–1815)",
         "count": 1
       },
       {
-        "name": "Beulah Vanderhoop",
+        "name": "Abraham Cooper",
         "count": 1
       }
     ]
@@ -503,27 +607,6 @@
     ]
   },
   {
-    "id": "fig-ezra-attaquin",
-    "name": "Ezra Attaquin",
-    "count": 4,
-    "events": [
-      "e36",
-      "e63",
-      "e72",
-      "e255"
-    ],
-    "coOccurs": [
-      {
-        "name": "Solomon Attaquin",
-        "count": 2
-      },
-      {
-        "name": "Phineas Fish",
-        "count": 1
-      }
-    ]
-  },
-  {
     "id": "fig-cynthia-attaquin",
     "name": "Cynthia Attaquin",
     "count": 4,
@@ -535,15 +618,19 @@
     ],
     "coOccurs": [
       {
+        "name": "Solomon Attaquin",
+        "count": 3
+      },
+      {
         "name": "John Conet",
         "count": 2
       },
       {
-        "name": "Solomon Attaquin",
-        "count": 2
+        "name": "Allan van Gestel",
+        "count": 1
       },
       {
-        "name": "Allan van Gestel",
+        "name": "John Milton Earle",
         "count": 1
       }
     ]
@@ -582,26 +669,6 @@
     ]
   },
   {
-    "id": "fig-matthew-mayhew-missionary",
-    "name": "Matthew Mayhew (missionary)",
-    "count": 3,
-    "events": [
-      "e3",
-      "e13",
-      "e90"
-    ],
-    "coOccurs": [
-      {
-        "name": "Elizabeth Occouch",
-        "count": 1
-      },
-      {
-        "name": "Hannah Capen",
-        "count": 1
-      }
-    ]
-  },
-  {
     "id": "fig-hannah-capen",
     "name": "Hannah Capen",
     "count": 3,
@@ -616,15 +683,15 @@
         "count": 2
       },
       {
-        "name": "Mercy Popenna",
-        "count": 1
-      },
-      {
         "name": "Sarah Francis",
         "count": 1
       },
       {
-        "name": "Matthew Mayhew (missionary)",
+        "name": "Mercy Popenna",
+        "count": 1
+      },
+      {
+        "name": "Matthew Mayhew Jr.",
         "count": 1
       }
     ]
@@ -640,19 +707,19 @@
     ],
     "coOccurs": [
       {
-        "name": "Bathsheba Wickett",
-        "count": 2
-      },
-      {
         "name": "Hannah Pocknet",
         "count": 2
       },
       {
-        "name": "Hannah Capen",
-        "count": 1
+        "name": "Bathsheba Wickett",
+        "count": 2
       },
       {
         "name": "Sarah Francis",
+        "count": 1
+      },
+      {
+        "name": "Hannah Capen",
         "count": 1
       }
     ]
@@ -760,27 +827,32 @@
     ]
   },
   {
-    "id": "fig-desire-mingo-attaquin",
-    "name": "Desire Mingo Attaquin",
-    "count": 2,
+    "id": "fig-solomon-attaquin-fl-1786",
+    "name": "Solomon Attaquin (fl. 1786)",
+    "count": 3,
     "events": [
-      "e24",
-      "e35"
+      "e35",
+      "e36",
+      "e255"
     ],
     "coOccurs": [
       {
-        "name": "Solomon Attaquin",
-        "count": 1
+        "name": "Desire Mingo Attaquin",
+        "count": 3
+      },
+      {
+        "name": "Ezra Attaquin",
+        "count": 2
       }
     ]
   },
   {
-    "id": "fig-matthias-amos",
-    "name": "Matthias Amos",
+    "id": "fig-matthew-mayhew-missionary",
+    "name": "Matthew Mayhew (missionary)",
     "count": 2,
     "events": [
-      "e34",
-      "e242"
+      "e3",
+      "e13"
     ],
     "coOccurs": []
   },
@@ -804,7 +876,7 @@
     ],
     "coOccurs": [
       {
-        "name": "Beulah Vanderhoop",
+        "name": "Beulah Occouch (fl. 1811–1815)",
         "count": 1
       },
       {
@@ -827,7 +899,7 @@
         "count": 2
       },
       {
-        "name": "Matthew Mayhew (missionary)",
+        "name": "Matthew Mayhew Jr.",
         "count": 1
       }
     ]
@@ -841,21 +913,6 @@
       "e112"
     ],
     "coOccurs": []
-  },
-  {
-    "id": "fig-william-vanderhoop",
-    "name": "William Vanderhoop",
-    "count": 2,
-    "events": [
-      "e113",
-      "e178"
-    ],
-    "coOccurs": [
-      {
-        "name": "Beulah Vanderhoop",
-        "count": 2
-      }
-    ]
   },
   {
     "id": "fig-josiah-quincy",
@@ -954,6 +1011,10 @@
       {
         "name": "Beulah Vanderhoop",
         "count": 2
+      },
+      {
+        "name": "William Vanderhoop",
+        "count": 1
       }
     ]
   },
@@ -969,12 +1030,21 @@
       {
         "name": "Cynthia Attaquin",
         "count": 1
+      },
+      {
+        "name": "Solomon Attaquin",
+        "count": 1
+      },
+      {
+        "name": "John Milton Earle",
+        "count": 1
       }
     ]
   },
   {
     "id": "fig-bathsheba-occouch",
     "name": "Bathsheba Occouch",
+    "count": 2,
     "events": [
       "e46",
       "e291"
@@ -984,21 +1054,49 @@
         "name": "Mary Cleggett Vanderhoop",
         "count": 1
       }
+    ]
+  },
+  {
+    "id": "fig-beulah-occouch-fl-1811-1815",
+    "name": "Beulah Occouch (fl. 1811–1815)",
+    "count": 2,
+    "events": [
+      "e75",
+      "e80"
     ],
-    "count": 2
+    "coOccurs": [
+      {
+        "name": "Abraham Cooper",
+        "count": 1
+      },
+      {
+        "name": "Zachariah Howwaswee",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "fig-matthias-amos",
+    "name": "Matthias Amos",
+    "count": 1,
+    "events": [
+      "e242"
+    ],
+    "coOccurs": []
   },
   {
     "id": "fig-daniel-tompkins",
     "name": "Daniel Tompkins",
+    "count": 1,
     "events": [
       "e273"
     ],
-    "coOccurs": [],
-    "count": 1
+    "coOccurs": []
   },
   {
     "id": "fig-jim-thorpe",
     "name": "Jim Thorpe",
+    "count": 1,
     "events": [
       "e278"
     ],
@@ -1007,30 +1105,30 @@
         "name": "Alice Attaquin",
         "count": 1
       }
-    ],
-    "count": 1
+    ]
   },
   {
     "id": "fig-elsie-clews-parsons",
     "name": "Elsie Clews Parsons",
+    "count": 1,
     "events": [
       "e287"
     ],
-    "coOccurs": [],
-    "count": 1
+    "coOccurs": []
   },
   {
     "id": "fig-vernon-pocknett",
     "name": "Vernon Pocknett",
+    "count": 1,
     "events": [
       "e298"
     ],
-    "coOccurs": [],
-    "count": 1
+    "coOccurs": []
   },
   {
     "id": "fig-charles-vanderhoop",
     "name": "Charles Vanderhoop",
+    "count": 1,
     "events": [
       "e302"
     ],
@@ -1039,21 +1137,21 @@
         "name": "Beulah Vanderhoop",
         "count": 1
       }
-    ],
-    "count": 1
+    ]
   },
   {
     "id": "fig-helen-vanderhoop-manning",
     "name": "Helen Vanderhoop Manning",
+    "count": 1,
     "events": [
       "e303"
     ],
-    "coOccurs": [],
-    "count": 1
+    "coOccurs": []
   },
   {
     "id": "fig-barney-zeitz",
     "name": "Barney Zeitz",
+    "count": 1,
     "events": [
       "e307"
     ],
@@ -1062,16 +1160,24 @@
         "name": "Rebecca Amos",
         "count": 1
       }
-    ],
-    "count": 1
+    ]
   },
   {
     "id": "fig-moshup",
     "name": "Moshup",
+    "count": 1,
     "events": [
       "e308"
     ],
-    "coOccurs": [],
-    "count": 1
+    "coOccurs": []
+  },
+  {
+    "id": "fig-matthias-amos-fl-1783",
+    "name": "Matthias Amos (fl. 1783)",
+    "count": 1,
+    "events": [
+      "e34"
+    ],
+    "coOccurs": []
   }
 ]

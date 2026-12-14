@@ -12,10 +12,10 @@ Each section is a tab with its own link:
 
 | Tab | What it shows |
 |---|---|
-| [Timeline Explorer](https://alinascott.github.io/ais.dissertationexplorer/#timeline-explorer) | 308 dated events in one row per part of the dissertation, filterable by chapter, era, theme, place and search. Click a dot for its details; drag the overview strip to zoom. |
+| [Timeline Explorer](https://alinascott.github.io/ais.dissertationexplorer/#timeline-explorer) | 306 dated events in one row per part of the dissertation, filterable by chapter, era, theme, place and search. Click a dot for its details; drag the overview strip to zoom. |
 | [Map](https://alinascott.github.io/ais.dissertationexplorer/#map) | The 25 places those events name, sized by number of events, with a list of places and the selected event alongside. |
 | [Chapter Synthesis](https://alinascott.github.io/ais.dissertationexplorer/#chapter-synthesis) | Each section’s central argument, evidence, key people, places, themes and core claim. |
-| [Key Figures](https://alinascott.github.io/ais.dissertationexplorer/#key-figures) | The 57 people who recur across the events; pick one to trace their thread through the timeline. |
+| [Key Figures](https://alinascott.github.io/ais.dissertationexplorer/#key-figures) | The 60 people who recur across the events; pick one to trace their thread through the timeline. |
 | [1834 Mashpee Petition](https://alinascott.github.io/ais.dissertationexplorer/#mashpee-petition) | Manuscript pages beside their transcription, the full text, and all 286 transcribed signers, with links for those who also appear in the dissertation. |
 | [About & Method](https://alinascott.github.io/ais.dissertationexplorer/#about) | How the data was gathered, what “possible match” means, how map locations are matched, and how to cite the site. |
 
